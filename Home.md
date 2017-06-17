@@ -1,0 +1,1 @@
+Welcome to the shangzhibo wiki!尚直播[尚直播](www.shangzhibo.com)
